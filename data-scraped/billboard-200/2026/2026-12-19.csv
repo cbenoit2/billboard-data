@@ -20,11 +20,11 @@ chart_week,current_week,title,performer,last_week,peak_pos,wks_on_chart
 2026-12-19,19,The Best Of Pentatonix Christmas,Pentatonix,25,7,NA
 2026-12-19,20,Thriller,Michael Jackson,17,1,NA
 2026-12-19,21,Rockin' Around The Christmas Tree: The Decca Christmas Recordings,Brenda Lee,27,12,NA
-2026-12-19,22,Christmas Essentials,Perry Como,30,22,NA
-2026-12-19,23,Last Christmas (Soundtrack),George Michael & Wham!,33,16,NA
-2026-12-19,24,Take Care,Drake,22,1,NA
-2026-12-19,25,The Best Of Bobby Helms,Bobby Helms,35,24,NA
-2026-12-19,26,The Dean Martin Christmas Album,Dean Martin,-,18,NA
+2026-12-19,22,Dino's Christmas,Dean Martin,186,22,NA
+2026-12-19,23,Christmas Essentials,Perry Como,30,23,NA
+2026-12-19,24,Last Christmas (Soundtrack),George Michael & Wham!,33,16,NA
+2026-12-19,25,Take Care,Drake,22,1,NA
+2026-12-19,26,The Best Of Bobby Helms,Bobby Helms,35,24,NA
 2026-12-19,27,Rudolph The Red Nosed Reindeer And Other Christmas Classics,Gene Autry,37,15,NA
 2026-12-19,28,Wrapped In Red,Kelly Clarkson,39,3,NA
 2026-12-19,29,Sour,Olivia Rodrigo,21,1,NA
@@ -103,16 +103,16 @@ chart_week,current_week,title,performer,last_week,peak_pos,wks_on_chart
 2026-12-19,102,Daughter From Hell,Gracie Abrams,87,1,NA
 2026-12-19,103,Teenage Dream,Katy Perry,114,1,NA
 2026-12-19,104,"good kid, m.A.A.d city",Kendrick Lamar,99,2,NA
-2026-12-19,105,Lost Weekend,Phoebe Bridgers,67,2,NA
-2026-12-19,106,Long Way Home,Stella Lefty,98,11,NA
+2026-12-19,105,Long Way Home,Stella Lefty,98,11,NA
+2026-12-19,106,Lost Weekend,Phoebe Bridgers,67,2,NA
 2026-12-19,107,The Way I Am,Luke Combs,112,2,NA
 2026-12-19,108,Eternal Sunshine,Ariana Grande,146,1,NA
 2026-12-19,109,The Best Of Sade,Sade,107,9,NA
 2026-12-19,110,Don't Look Down,Rod Wave,94,1,NA
 2026-12-19,111,Greatest Hits,2Pac,131,3,NA
 2026-12-19,112,PERFECT STORM (EP),TOMORROW X TOGETHER,19,3,NA
-2026-12-19,113,Journey's Greatest Hits,Journey,122,10,NA
-2026-12-19,114,T R A P S O U L,Bryson Tiller,120,8,NA
+2026-12-19,113,T R A P S O U L,Bryson Tiller,120,8,NA
+2026-12-19,114,Journey's Greatest Hits,Journey,122,10,NA
 2026-12-19,115,Doo-Wops & Hooligans,Bruno Mars,92,3,NA
 2026-12-19,116,Ella Wishes You A Swinging Christmas,Ella Fitzgerald,173,45,NA
 2026-12-19,117,Greatest Hits,Creed,135,15,NA
@@ -143,57 +143,57 @@ chart_week,current_week,title,performer,last_week,peak_pos,wks_on_chart
 2026-12-19,142,The Girl Of Your Dreams,Ashe,126,20,NA
 2026-12-19,143,The Collection,OneRepublic,152,46,NA
 2026-12-19,144,"Thank U, Next",Ariana Grande,-,1,NA
-2026-12-19,145,Dino's Christmas,Dean Martin,186,54,NA
-2026-12-19,146,2014 Forest Hills Drive,J. Cole,157,1,NA
-2026-12-19,147,It's Officially Christmas: The Double Album,Dan + Shay,-,88,NA
-2026-12-19,148,Beauty Behind The Madness,The Weeknd,158,1,NA
-2026-12-19,149,Goodbye & Good Riddance,Juice WRLD,167,4,NA
-2026-12-19,150,Nothing Was The Same,Drake,159,1,NA
+2026-12-19,145,2014 Forest Hills Drive,J. Cole,157,1,NA
+2026-12-19,146,It's Officially Christmas: The Double Album,Dan + Shay,-,88,NA
+2026-12-19,147,Beauty Behind The Madness,The Weeknd,158,1,NA
+2026-12-19,148,Goodbye & Good Riddance,Juice WRLD,167,4,NA
+2026-12-19,149,Nothing Was The Same,Drake,159,1,NA
+2026-12-19,150,Am I The Drama?,Cardi B,156,1,NA
 2026-12-19,151,Greatest Hits,Pitbull,161,48,NA
-2026-12-19,152,Am I The Drama?,Cardi B,156,1,NA
-2026-12-19,153,That's Just Me,Riley Green,138,3,NA
-2026-12-19,154,Don't Mind If I Do,Riley Green,145,25,NA
-2026-12-19,155,Abbey Road,The Beatles,119,1,NA
-2026-12-19,156,Greatest Hits,Tom Petty And The Heartbreakers,153,2,NA
-2026-12-19,157,I Never Liked You,Future,163,1,NA
-2026-12-19,158,111XPANTIA,Fuerza Regida,168,2,NA
-2026-12-19,159,Fallen,Evanescence,121,3,NA
-2026-12-19,160,"Greatest Hits, Vol. I & II",Billy Joel,143,6,NA
-2026-12-19,161,Break The Cycle,Staind,133,1,NA
-2026-12-19,162,The Beach Boys' Christmas Album,The Beach Boys,-,66,NA
-2026-12-19,163,Mud,Remi Wolf,197,18,NA
-2026-12-19,164,Ultraviolence,Lana Del Rey,182,1,NA
-2026-12-19,165,Imagine,John Lennon,-,1,NA
-2026-12-19,166,The Ghosts Of Christmas Eve,Trans-Siberian Orchestra,-,9,NA
-2026-12-19,167,Dr. Seuss' How The Grinch Stole Christmas!,Soundtrack,196,90,NA
-2026-12-19,168,BETTER OVER TIME,BigXthaPlug,151,7,NA
-2026-12-19,169,Swag,Justin Bieber,175,2,NA
-2026-12-19,170,Dangerous Woman,Ariana Grande,-,2,NA
-2026-12-19,171,This & That,Stray Kids,50,1,NA
-2026-12-19,172,Metallica,Metallica,166,1,NA
-2026-12-19,173,McCartney II,Paul McCartney,-,3,NA
-2026-12-19,174,GOLDEN HOUR : Part.6 (EP),ATEEZ,32,1,NA
-2026-12-19,175,Grace,Jeff Buckley,141,82,NA
-2026-12-19,176,I'm So Happy,Ms. Rachel,154,16,NA
-2026-12-19,177,Lover,Taylor Swift,149,1,NA
-2026-12-19,178,DAMN.,Kendrick Lamar,155,1,NA
-2026-12-19,179,Greatest Hits,Guns N' Roses,169,3,NA
-2026-12-19,180,This One's For You,Luke Combs,164,4,NA
-2026-12-19,181,Zach Bryan,Zach Bryan,162,1,NA
-2026-12-19,182,GNX,Kendrick Lamar,179,1,NA
-2026-12-19,183,My Beautiful Dark Twisted Fantasy,Kanye West,180,1,NA
-2026-12-19,184,A Very Jonas Christmas Movie (Soundtrack),Jonas Brothers,-,52,NA
-2026-12-19,185,Home Alone,Soundtrack,-,96,NA
-2026-12-19,186,Submarine,The Marias,171,17,NA
-2026-12-19,187,More Life,Drake,191,1,NA
-2026-12-19,188,Dying In This House,Mack Geiger,183,38,NA
-2026-12-19,189,Their Greatest Hits 1971-1975,Eagles,185,1,NA
-2026-12-19,190,Artist,A Boogie wit da Hoodie,-,70,NA
-2026-12-19,191,A Legendary Christmas,John Legend,-,22,NA
-2026-12-19,192,Beautiful Chaos (EP),KATSEYE,124,4,NA
-2026-12-19,193,Traveller,Chris Stapleton,184,1,NA
-2026-12-19,194,After Hours,The Weeknd,178,1,NA
-2026-12-19,195,SIS (Soft Is Strong) (EP),KATSEYE,137,98,NA
+2026-12-19,152,That's Just Me,Riley Green,138,3,NA
+2026-12-19,153,Don't Mind If I Do,Riley Green,145,25,NA
+2026-12-19,154,Abbey Road,The Beatles,119,1,NA
+2026-12-19,155,Greatest Hits,Tom Petty And The Heartbreakers,153,2,NA
+2026-12-19,156,I Never Liked You,Future,163,1,NA
+2026-12-19,157,111XPANTIA,Fuerza Regida,168,2,NA
+2026-12-19,158,Fallen,Evanescence,121,3,NA
+2026-12-19,159,"Greatest Hits, Vol. I & II",Billy Joel,143,6,NA
+2026-12-19,160,Break The Cycle,Staind,133,1,NA
+2026-12-19,161,The Beach Boys' Christmas Album,The Beach Boys,-,66,NA
+2026-12-19,162,Mud,Remi Wolf,197,18,NA
+2026-12-19,163,Ultraviolence,Lana Del Rey,182,1,NA
+2026-12-19,164,Imagine,John Lennon,-,1,NA
+2026-12-19,165,The Ghosts Of Christmas Eve,Trans-Siberian Orchestra,-,9,NA
+2026-12-19,166,Dr. Seuss' How The Grinch Stole Christmas!,Soundtrack,196,90,NA
+2026-12-19,167,BETTER OVER TIME,BigXthaPlug,151,7,NA
+2026-12-19,168,Swag,Justin Bieber,175,2,NA
+2026-12-19,169,Dangerous Woman,Ariana Grande,-,2,NA
+2026-12-19,170,This & That,Stray Kids,50,1,NA
+2026-12-19,171,Metallica,Metallica,166,1,NA
+2026-12-19,172,McCartney II,Paul McCartney,-,3,NA
+2026-12-19,173,GOLDEN HOUR : Part.6 (EP),ATEEZ,32,1,NA
+2026-12-19,174,Grace,Jeff Buckley,141,82,NA
+2026-12-19,175,I'm So Happy,Ms. Rachel,154,16,NA
+2026-12-19,176,Lover,Taylor Swift,149,1,NA
+2026-12-19,177,DAMN.,Kendrick Lamar,155,1,NA
+2026-12-19,178,Greatest Hits,Guns N' Roses,169,3,NA
+2026-12-19,179,This One's For You,Luke Combs,164,4,NA
+2026-12-19,180,Zach Bryan,Zach Bryan,162,1,NA
+2026-12-19,181,GNX,Kendrick Lamar,179,1,NA
+2026-12-19,182,My Beautiful Dark Twisted Fantasy,Kanye West,180,1,NA
+2026-12-19,183,A Very Jonas Christmas Movie (Soundtrack),Jonas Brothers,-,52,NA
+2026-12-19,184,Home Alone,Soundtrack,-,96,NA
+2026-12-19,185,Submarine,The Marias,171,17,NA
+2026-12-19,186,More Life,Drake,191,1,NA
+2026-12-19,187,Dying In This House,Mack Geiger,183,38,NA
+2026-12-19,188,Their Greatest Hits 1971-1975,Eagles,185,1,NA
+2026-12-19,189,Artist,A Boogie wit da Hoodie,-,70,NA
+2026-12-19,190,A Legendary Christmas,John Legend,-,22,NA
+2026-12-19,191,Beautiful Chaos (EP),KATSEYE,124,4,NA
+2026-12-19,192,Traveller,Chris Stapleton,184,1,NA
+2026-12-19,193,After Hours,The Weeknd,178,1,NA
+2026-12-19,194,SIS (Soft Is Strong) (EP),KATSEYE,137,98,NA
+2026-12-19,195,The Dean Martin Christmas Album,Dean Martin,-,18,NA
 2026-12-19,196,35 Biggest Hits,Toby Keith,174,1,NA
 2026-12-19,197,The Very Best Of Daryl Hall John Oates,Daryl Hall John Oates,187,34,NA
 2026-12-19,198,The Very Best Of The Eagles,Eagles,-,3,NA
